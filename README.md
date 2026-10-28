@@ -21,7 +21,7 @@
 
 - 🏢 Working as a **Full-Stack Software Developer**
 - 🎓 Studying Master’s degree in **Computer Science** @ *UKF FPVaI*, Nitra
-- 🧠 My diploma thesis focuses on **Security Analysis and Detection of Advanced Mobile Malware Using Machine Learning**
+- 🧠 My diploma thesis focuses on **Detection of Modified and Obfuscated Malicious Android Applications Using Penetration Testing and Machine Learning**
 - 🌱 For me, programming brings back the feeling of being a kid — curious, playful, excited to discover & learn something new.
 - 🤖 Passionate about building innovative software mainly with **React** and **NestJS**.
 - 🩵 Outside of tech, I enjoy movies 🍿, books 📚 and of course, good cup of espresso ☕.
@@ -35,7 +35,6 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Frontend Frameworks & Libraries**
 
@@ -43,7 +42,6 @@
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 **Backend Frameworks**
 
@@ -59,18 +57,16 @@
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ---
 
 ## 📚 Currently Learning
 
 - 👁️ **Computer Vision** & **Vision-Language Models** — object detection, recognition, and real-world image/video applications.
-- ⚙️ **Software Engineering** & **System Design** — frontend, backend, deployment, and DevOps, with a focus on scalable architecture and reliable systems.
 - 🔐 **Cybersecurity** — Learning about computer, mobile, network, and application security, with a focus on identifying vulnerabilities and protecting digital systems.
 
 ---
