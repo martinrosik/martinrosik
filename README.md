@@ -62,12 +62,3 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
----
-
-## 📚 Currently Learning
-
-- 👁️ **Computer Vision** & **Vision-Language Models** — object detection, recognition, and real-world image/video applications.
-- 🔐 **Cybersecurity** — Learning about computer, mobile, network, and application security, with a focus on identifying vulnerabilities and protecting digital systems.
-
----
-
