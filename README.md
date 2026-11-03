@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/martinrosik/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:martin.rosik@protonmail.com">
+  <a href="mailto:martin.rosik.contact@protonmail.com">
     <img src="https://img.shields.io/badge/Proton%20Mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" />
   </a>
   <a href="https://x.com/martin_rosik12">
