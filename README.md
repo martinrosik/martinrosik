@@ -24,7 +24,7 @@
 - 🧠 My diploma thesis focuses on **Detection of Modified and Obfuscated Malicious Android Applications Using Penetration Testing and Machine Learning**
 - 🌱 For me, programming brings back the feeling of being a kid — curious, playful, excited to discover & learn something new.
 - 🤖 Passionate about building innovative software mainly with **React** and **NestJS**.
-- 🩵 Outside of tech, I enjoy movies 🍿, books 📚 and of course, good cup of espresso ☕.
+- 🩵 Outside of tech, I enjoy movies, rock & jazz music, sci-fi books, good coffee, and Japanese food.
 
 ---
 
