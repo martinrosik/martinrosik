@@ -22,8 +22,8 @@
 - 🏢 Working as a **Full-Stack Software Developer**
 - 🎓 Studying Master’s degree in **Computer Science** @ *UKF FPVaI*, Nitra
 - 🧠 My diploma thesis focuses on **Detection of Modified and Obfuscated Malicious Android Applications Using Penetration Testing and Machine Learning**
-- 🌱 For me, programming brings back the feeling of being a kid — curious, playful, excited to discover & learn something new.
-- 🤖 Passionate about building innovative software mainly with **React** and **NestJS**.
+- 🌱 For me, programming is like a playground where I get to experiment, learn and build fun, interesting & useful things.
+- 🤖 Passionate about building software mainly with **React** and **NestJS**.
 - 🩵 Outside of tech, I enjoy movies, rock & jazz music, sci-fi books, good coffee, and Japanese food.
 
 ---
