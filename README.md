@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Martin 👋</h1>
 <p align="center">
-  <b>Software Developer · Interested in Computer Vision & ML · Cybersecurity Enthusiast</b><br/>
+  <b>Software Developer · Interested in Machine Learning · Cybersecurity Enthusiast</b><br/>
   <i>Building reliable software — from full-stack applications to innovative solutions</i>
 </p>
 <p align="center">
@@ -24,7 +24,7 @@
 - 🧠 My diploma thesis focuses on **Detection of Modified and Obfuscated Malicious Android Applications Using Penetration Testing and Machine Learning**
 - 🌱 For me, programming is like a playground where I get to experiment, learn and build fun, interesting & useful things.
 - 🤖 Passionate about building software mainly with **React** and **NestJS**.
-- 🩵 Outside of tech, I enjoy movies, rock & jazz music, sci-fi books, good coffee, and Japanese food.
+- 🩵 Outside of tech, I enjoy movies, rock, rap & jazz music, sci-fi books, good coffee, and Japanese food.
 
 ---
 
