@@ -22,7 +22,7 @@
 - 🎓 Studying Master’s degree in **Computer Science** @ UKF FPVaI, Nitra
 - 🧠 My diploma thesis focuses on **Detection of Modified and Obfuscated Malicious Android Applications Using Penetration Testing and Machine Learning**
 - 🚀 Passionate about building software mainly with **React** and **NestJS**.
-- 🩵 Outside of tech, I enjoy movies, rock, rap & jazz music, sci-fi books, good coffee, and Japanese food.
+- 🩵 Outside of tech, I enjoy movies 🍿, rap & jazz music 🎶, sci-fi books 📚, good coffee ☕️, and Japanese food 🍣.
 
 ---
 
